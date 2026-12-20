@@ -15,7 +15,7 @@
 
 ## 🎯 Profil
 
-**Ingénieur informaticien** et fondateur de **Korbon Labs** à Conakry, passionné de tech, de nouvelles technologies et d’**intelligence artificielle**. Je conçois, déploie et exploite des logiciels pour des usages très variés : formation en ligne, transfert d’argent, point de vente, livraison, gestion scolaire, BTP, cartographie et infrastructures urbaines, assistants IA. Du produit à la production (web, mobile, serveurs, sauvegardes), avec un engagement constant dans la **formation au numérique** en Guinée.
+**Ingénieur informaticien** et fondateur de **Korbon Labs**, entreprise de services et de logiciels à Conakry, passionné de tech, de nouvelles technologies et d’**intelligence artificielle**. Je conçois, déploie et exploite des logiciels pour des usages très variés : formation en ligne, transfert d’argent, point de vente, livraison, gestion scolaire, BTP, cartographie et infrastructures urbaines, assistants IA. Du produit à la production (web, mobile, serveurs, sauvegardes), avec un engagement constant dans la **formation au numérique** en Guinée.
 
 ---
 
@@ -24,8 +24,10 @@
 ### **Korbon Labs** — *Fondateur & ingénieur*
 **En cours | Conakry, Guinée**
 
+Entreprise de services et de logiciels : édition de logiciels, projets sur mesure, mise en production et exploitation.
+
 - **KorbonLearn :** plateforme de formation en ligne en français — cours vidéo (HLS chiffré, Cloudflare R2), quiz, certificats, vente en francs guinéens — [learn.korbonlabs.com](https://learn.korbonlabs.com)
-- **Produits numériques :** boutique, e‑books, modèles Excel et studio vidéo
+- **Logiciels et services :** applications web et mobiles pour des entreprises et organisations (voir les projets récents)
 - **Exploitation :** serveur auto‑hébergé (Docker Swarm, Dokploy, tunnel Cloudflare), intégration continue, sauvegardes chiffrées hors serveur
 
 ---

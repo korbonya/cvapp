@@ -15,7 +15,7 @@
 
 ## 🎯 Profile
 
-**Computer engineer** and founder of **Korbon Labs** in Conakry, passionate about tech, emerging technologies and **artificial intelligence**. I design, ship and run software for very different uses: online learning, money transfer, point of sale, delivery, school management, construction, mapping and urban infrastructure, AI assistants. From product to production (web, mobile, servers, backups), with a steady commitment to **digital skills training** in Guinea.
+**Computer engineer** and founder of **Korbon Labs**, a services and software company in Conakry, passionate about tech, emerging technologies and **artificial intelligence**. I design, ship and run software for very different uses: online learning, money transfer, point of sale, delivery, school management, construction, mapping and urban infrastructure, AI assistants. From product to production (web, mobile, servers, backups), with a steady commitment to **digital skills training** in Guinea.
 
 ---
 
@@ -24,8 +24,10 @@
 ### **Korbon Labs** — *Founder & Engineer*
 **Ongoing | Conakry, Guinea**
 
+Services and software company: software products, custom projects, production deployment and operations.
+
 - **KorbonLearn:** French‑language online learning platform — video courses (encrypted HLS, Cloudflare R2), quizzes, certificates, sales in Guinean francs — [learn.korbonlabs.com](https://learn.korbonlabs.com)
-- **Digital products:** store, e‑books, Excel templates and video studio
+- **Software and services:** web and mobile applications for companies and organisations (see recent projects)
 - **Operations:** self‑hosted server (Docker Swarm, Dokploy, Cloudflare tunnel), continuous integration, encrypted off‑site backups
 
 ---
