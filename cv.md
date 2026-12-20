@@ -1,5 +1,5 @@
 # MAMADOU ALPHA BALDÉ
-**Ingénieur Full‑Stack & Expert IA | Tech Lead & Formateur**
+**Ingénieur informaticien · Fondateur de Korbon Labs · Tech, nouvelles technologies & IA**
 
 ---
 
@@ -15,13 +15,20 @@
 
 ## 🎯 Profil
 
-**Ingénieur logiciel expérimenté** avec **6+ années** de spécialisation en développement web, mobile et **intelligence artificielle**. Expert de l’écosystème React/Next.js, avec une forte expertise en **conception de chatbots LLM**, **architecture d’applications scalables** et **solutions CMS/LMS**.
-
-**Leadership technique** confirmé : encadrement d’équipes de développement et formation de **500+ professionnels** sur 15+ cohortes.
+**Ingénieur informaticien** et fondateur de **Korbon Labs** à Conakry, passionné de tech, de nouvelles technologies et d’**intelligence artificielle**. Je conçois, déploie et exploite des logiciels pour des usages très variés : formation en ligne, transfert d’argent, point de vente, livraison, gestion scolaire, BTP, cartographie et infrastructures urbaines, assistants IA. Du produit à la production (web, mobile, serveurs, sauvegardes), avec un engagement constant dans la **formation au numérique** en Guinée.
 
 ---
 
 ## 💼 Expérience professionnelle
+
+### **Korbon Labs** — *Fondateur & ingénieur*
+**En cours | Conakry, Guinée**
+
+- **KorbonLearn :** plateforme de formation en ligne en français — cours vidéo (HLS chiffré, Cloudflare R2), quiz, certificats, vente en francs guinéens — [learn.korbonlabs.com](https://learn.korbonlabs.com)
+- **Produits numériques :** boutique, e‑books, modèles Excel et studio vidéo
+- **Exploitation :** serveur auto‑hébergé (Docker Swarm, Dokploy, tunnel Cloudflare), intégration continue, sauvegardes chiffrées hors serveur
+
+---
 
 ### **Smart SARL** — *Tech Lead & Développeur Full‑Stack*
 **Juillet 2021 – Présent | Conakry, Guinée**
@@ -103,9 +110,24 @@
 
 ---
 
+## 🧭 Projets récents (GitHub)
+
+Sélection tirée de [github.com/korbonya](https://github.com/korbonya) :
+
+- **Éducation :** KorbonLearn ; gestion scolaire ; application hors ligne d’apprentissage de l’arabe (Flutter) ; parcours pratique d’applications IA ; supports de la formation RCUN à Nzérékoré
+- **Finance & commerce :** taux et transferts d’argent Canada–Guinée ([guicanfly.com](https://guicanfly.com)) ; distribution de crédit électronique ; applications de point de vente ; suivi ventes, stock et crédits pour petites boutiques
+- **Logistique & services :** livraison de repas ; application de gare routière ; invitations vidéo de mariage et de baptême
+- **BTP & industrie :** ERP (ERPNext) pour un groupe BTP ; assistant de devis BTP ; gestion de briqueterie
+- **Cartographie & ville :** Atlas 224 ; supervision des feux de carrefour ; guide NTCIP interactif avec simulateur
+- **IA & médias :** chatbots et assistants (Vercel AI SDK, OpenAI, RAG) ; génération vidéo reproductible
+
+---
+
 ## 🎓 Formation & enseignement
 
 ### **Formateur Expert** — *Écosystème Tech Guinéen*
+
+**Enabel & AGPDP** — marketing digital, formation la plus récente
 
 **WFD Guinée (AGPDP)** *(Nov. 2024 – Présent)*
 - Module "Opportunités du Numérique" : **12+ cohortes, 360+ participants**

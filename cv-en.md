@@ -1,5 +1,5 @@
 # MAMADOU ALPHA BALDÉ
-**Full‑Stack Engineer & AI Expert | Tech Lead & Trainer**
+**Computer Engineer · Founder of Korbon Labs · Tech, emerging technologies & AI**
 
 ---
 
@@ -15,13 +15,20 @@
 
 ## 🎯 Profile
 
-**Experienced software engineer** with **6+ years** of specialization in web, mobile and **artificial intelligence** development. Expert in the React/Next.js ecosystem, with strong expertise in **LLM chatbot design**, **scalable application architecture** and **CMS/LMS solutions**.
-
-**Confirmed technical leadership**: team management and training of **500+ professionals** across 15+ cohorts.
+**Computer engineer** and founder of **Korbon Labs** in Conakry, passionate about tech, emerging technologies and **artificial intelligence**. I design, ship and run software for very different uses: online learning, money transfer, point of sale, delivery, school management, construction, mapping and urban infrastructure, AI assistants. From product to production (web, mobile, servers, backups), with a steady commitment to **digital skills training** in Guinea.
 
 ---
 
 ## 💼 Professional Experience
+
+### **Korbon Labs** — *Founder & Engineer*
+**Ongoing | Conakry, Guinea**
+
+- **KorbonLearn:** French‑language online learning platform — video courses (encrypted HLS, Cloudflare R2), quizzes, certificates, sales in Guinean francs — [learn.korbonlabs.com](https://learn.korbonlabs.com)
+- **Digital products:** store, e‑books, Excel templates and video studio
+- **Operations:** self‑hosted server (Docker Swarm, Dokploy, Cloudflare tunnel), continuous integration, encrypted off‑site backups
+
+---
 
 ### **Smart SARL** — *Tech Lead & Full‑Stack Developer*
 **July 2021 – Present | Conakry, Guinea**
@@ -103,9 +110,24 @@
 
 ---
 
+## 🧭 Recent projects (GitHub)
+
+A selection from [github.com/korbonya](https://github.com/korbonya):
+
+- **Education:** KorbonLearn; school management; offline Arabic learning app (Flutter); hands‑on AI applications track; training materials for the RCUN programme in Nzérékoré
+- **Finance & retail:** Canada–Guinea exchange rates and money transfer ([guicanfly.com](https://guicanfly.com)); electronic credit distribution; point‑of‑sale apps; sales, stock and credit tracking for small shops
+- **Logistics & services:** meal delivery; bus station app; video wedding and naming‑ceremony invitations
+- **Construction & industry:** ERP (ERPNext) for a construction group; construction quote assistant; brickworks management
+- **Mapping & city:** Atlas 224; traffic light supervision; interactive NTCIP guide with simulator
+- **AI & media:** chatbots and assistants (Vercel AI SDK, OpenAI, RAG); reproducible video generation
+
+---
+
 ## 🎓 Training & Teaching
 
 ### **Expert Trainer** — *Guinean Tech Ecosystem*
+
+**Enabel & AGPDP** — digital marketing, most recent training
 
 **WFD Guinea (AGPDP)** *(Nov. 2024 – Present)*
 - "Digital Opportunities" module: **12+ cohorts, 360+ participants**
