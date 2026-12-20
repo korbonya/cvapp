@@ -1,30 +1,26 @@
-Web CV pour Mamadou Alpha Baldé
-================================
+CV de Mamadou Alpha Baldé
+=========================
 
-Fichiers générés:
-- `index.html` — page du CV (responsive, imprimable)
-- `styles.css` — styles compacts + styles d’impression A4 (<= 2 pages visées)
-- `script.js` — partage de lien et téléchargement PDF (impression)
+Site publié : https://korbonya.github.io/cvapp/ (français) et https://korbonya.github.io/cvapp/index-en.html (anglais).
 
-Utilisation rapide
-------------------
+Fichiers
+- `index.html`, `index-en.html` : le CV en français et en anglais (HTML statique, sprite d’icônes SVG intégré).
+- `styles.css` : design, thème clair et sombre, impression A4.
+- `script.js` : bouton de thème, partage, PDF, animations discrètes.
+- `assets/fonts/` : Bricolage Grotesque, Instrument Sans, JetBrains Mono (SIL OFL), auto-hébergées.
+- `assets/favicon.svg`, `photo.jpg`.
+- `cv.md`, `cv-en.md` : versions texte du contenu.
 
-1. Ouvrir `index.html` dans votre navigateur.
-2. Boutons en haut à droite:
-	- « Partager » — utilise l’API Web Share si disponible, sinon copie le lien.
-	- « Télécharger PDF » — ouvre la boîte d’impression; choisissez « Enregistrer en PDF ».
+Thème
+- Par défaut, le thème suit celui du système (clair ou sombre).
+- Le bouton de la barre du haut passe à : automatique, clair, sombre. Le choix forcé est mémorisé dans le navigateur.
+- Les couleurs viennent du drapeau guinéen (rouge, jaune, vert) ; elles sont définies une seule fois dans `:root` de `styles.css` avec `light-dark()`.
 
-Impression en 2 pages maximum
------------------------------
+Icônes (toutes libres)
+- Lucide (licence ISC), Bootstrap Icons pour LinkedIn (MIT), Simple Icons pour GitHub (CC0). Aucun émoji.
 
-- Mise en page optimisée A4 avec marges compactes et police réduite en impression.
-- Les boutons et éléments non essentiels sont masqués lors de l’impression.
-- Selon le zoom du navigateur et l’OS, ajuster l’échelle d’impression à 95–100% si besoin.
+PDF
+- Le bouton « PDF » ouvre la boîte d’impression ; choisir « Enregistrer au format PDF ». L’impression est toujours en clair.
 
-Personnalisation
----------------
-
-- Remplacez `photo.jpg` par votre photo.
-- Éditez le contenu dans `index.html` (sections, liens, projets).
-- Ajustez `styles.css` pour vos préférences de couleurs/espacements.
-
+Modifier le contenu
+- Éditer directement `index.html` et `index-en.html` (même structure dans les deux langues).
