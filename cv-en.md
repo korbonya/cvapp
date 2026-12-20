@@ -127,12 +127,12 @@ A selection from [github.com/korbonya](https://github.com/korbonya):
 
 ### **Expert Trainer** — *Guinean Tech Ecosystem*
 
-**Enabel & AGPDP** — digital marketing, most recent training
+**Enabel** — digital marketing training, in partnership with local consulting firms
 
-**WFD Guinea (AGPDP)** *(Nov. 2024 – Present)*
+**WFD Guinea** *(Nov. 2024 – Present)*
 - "Digital Opportunities" module: **12+ cohorts, 360+ participants**
 
-**Nimba Hub – 1000TechLeaders** *(June – Sep. 2024)*
+**Nimba Hub – 1000 Tech Leaders (1st edition)** *(June – Sep. 2024)*
 - Advanced frontend training and digital skills
 - Facilitation of **3 cohorts of 30 participants**
 

@@ -127,12 +127,12 @@ Sélection tirée de [github.com/korbonya](https://github.com/korbonya) :
 
 ### **Formateur Expert** — *Écosystème Tech Guinéen*
 
-**Enabel & AGPDP** — marketing digital, formation la plus récente
+**Enabel** — formations au marketing digital, en collaboration avec des cabinets de la place
 
-**WFD Guinée (AGPDP)** *(Nov. 2024 – Présent)*
+**WFD Guinée** *(Nov. 2024 – Présent)*
 - Module "Opportunités du Numérique" : **12+ cohortes, 360+ participants**
 
-**Nimba Hub – 1000TechLeaders** *(Juin – Sept. 2024)*
+**Nimba Hub – 1000 Tech Leaders (1re édition)** *(Juin – Sept. 2024)*
 - Formation frontend avancée et compétences numériques
 - Animation de **3 cohortes de 30 participants**
 
