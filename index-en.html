@@ -6,8 +6,8 @@
     <title>Mamadou Alpha Baldé — Computer Engineer · Korbon Labs</title>
     <meta name="description" content="Resume of Mamadou Alpha Baldé — computer engineer, founder of Korbon Labs in Conakry, passionate about tech, emerging technologies and artificial intelligence" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)" data-scheme="light" />
-    <meta name="theme-color" content="#0a0b0e" media="(prefers-color-scheme: dark)" data-scheme="dark" />
+    <meta name="theme-color" content="#f4f8fc" media="(prefers-color-scheme: light)" data-scheme="light" />
+    <meta name="theme-color" content="#08192b" media="(prefers-color-scheme: dark)" data-scheme="dark" />
     <link rel="canonical" href="https://korbonya.github.io/cvapp/index-en.html" />
     <link rel="alternate" hreflang="fr" href="https://korbonya.github.io/cvapp/" />
     <link rel="alternate" hreflang="en" href="https://korbonya.github.io/cvapp/index-en.html" />
@@ -19,7 +19,7 @@
     <meta property="og:locale" content="en_US" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       /* Thème : système par défaut, choix mémorisé s'il a été forcé. Exécuté avant le rendu pour éviter tout flash. */
       (function () {
@@ -28,7 +28,10 @@
         try {
           var s = localStorage.getItem('cv-theme');
           if (s === 'light' || s === 'dark') d.setAttribute('data-theme', s);
+          var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+          if (!calm && !sessionStorage.getItem('cv-seen')) d.classList.add('loading');
         } catch (e) {}
+        setTimeout(function () { d.classList.remove('loading'); d.classList.add('intro'); }, 3500);
       })();
     </script>
     <link rel="stylesheet" href="styles.css" />
@@ -170,83 +173,84 @@
       </defs>
     </svg>
 
+    <div class="loader" aria-hidden="true"><span class="ld-n">000</span><span class="ld-t">Mamadou Alpha Baldé</span></div>
+    <div class="progress" aria-hidden="true"><i></i></div>
     <a class="skip" href="#main">Skip to content</a>
 
-    <header class="nav no-print">
+    <header class="nav">
       <div class="wrap nav-in">
-        <a class="brand" href="#top" aria-label="Mamadou Alpha Baldé">
-          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="brand-name">Mamadou Alpha Baldé</span>
-        </a>
+        <a class="brand" href="#top" aria-label="Mamadou Alpha Baldé"><span class="brand-mark" aria-hidden="true">MAB</span><span class="brand-name">Mamadou Alpha Baldé</span></a>
         <nav class="nav-links" aria-label="Main navigation">
-          <a href="#profil">Profile</a><a href="#experience">Experience</a><a href="#projets">Projects</a><a href="#formation">Training</a><a href="#competences">Skills</a><a href="#contact">Contact</a>
+          <a href="#profil"><span>01</span>Profile</a><a href="#experience"><span>02</span>Experience</a><a href="#projets"><span>03</span>Projects</a><a href="#formation"><span>04</span>Training</a><a href="#competences"><span>05</span>Skills</a><a href="#contact"><span>06</span>Contact</a>
         </nav>
         <div class="nav-tools">
           <a class="btn btn--icon has-lbl" href="index.html" hreflang="fr" lang="fr" title="Languages"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-languages"/></svg><span class="lbl" aria-hidden="true">FR</span><span class="sr-only">Français</span></a>
           <button id="btn-theme" class="btn btn--icon theme-btn" type="button" aria-label="Change theme" title="Change theme">
             <svg class="ic ti ti-auto" aria-hidden="true" focusable="false"><use href="#i-monitor"/></svg><svg class="ic ti ti-light" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg><svg class="ic ti ti-dark" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg>
           </button>
-          <button id="btn-share" class="btn btn--icon has-lbl" type="button" title="Share this resume"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-share-2"/></svg><span class="lbl" aria-hidden="true">Share</span><span class="sr-only lbl-sr">Share this resume</span></button>
+          <button id="btn-share" class="btn btn--icon has-lbl" type="button" title="Share this resume"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-share-2"/></svg><span class="lbl" aria-hidden="true">Share</span><span class="sr-only">Share this resume</span></button>
           <button id="btn-print" class="btn btn--icon btn--solid has-lbl" type="button" title="Download as PDF"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-printer"/></svg><span class="lbl" aria-hidden="true">PDF</span><span class="sr-only">Download as PDF</span></button>
         </div>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero" id="top">
-        <div class="hero-bg" aria-hidden="true"><div class="hero-grid-lines"></div></div>
+      <section class="hero" id="top" aria-label="Mamadou Alpha Baldé">
         <div class="wrap">
-          <div class="hero-grid">
-            <div class="hero-copy">
-              <p class="eyebrow rv"><span class="pulse" aria-hidden="true"></span>Conakry, Guinea · Local missions and remote work</p>
-              <h1 class="rv" style="--d:60ms"><span>Mamadou</span> <span>Alpha</span> <span class="grad">Baldé</span></h1>
-              <p class="role rv" style="--d:140ms">Computer engineer, <em>founder of Korbon Labs</em></p>
-              <p class="tagline rv" style="--d:180ms">Tech, emerging technologies &amp; AI</p>
-              <div class="hero-cta rv" style="--d:240ms">
-                <a class="btn btn--solid" href="mailto:mamadoualpha618@gmail.com"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>Get in touch<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg></a>
-                <a class="btn" href="https://github.com/korbonya" target="_blank" rel="noopener"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg>GitHub</a>
-                <a class="btn" href="https://www.linkedin.com/in/korbonya" target="_blank" rel="noopener"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg>LinkedIn</a>
-              </div>
-            </div>
-            <div class="portrait rv" style="--d:200ms">
-              <div class="portrait-frame"><img src="photo.jpg" width="1024" height="1024" alt="Photo of Mamadou Alpha Baldé" fetchpriority="high" /></div>
-              <div class="portrait-chip">
-                <span class="chip-ico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-building-2"/></svg></span>
-                <div><b>Korbon Labs</b><span>Services &amp; software</span></div>
-              </div>
-            </div>
+          <div class="hero-meta">
+            <p><span class="pulse" aria-hidden="true"></span>Conakry, Guinea · Local missions and remote work</p>
+            <p class="clock" data-tz="Africa/Conakry"><span class="clock-t" aria-hidden="true">--:--</span> <span class="clock-l">Conakry · GMT</span></p>
           </div>
 
-          <div class="stats rv" style="--d:120ms">
-            <div class="stat"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><p class="stat-n"><span data-count="6" data-suffix="+">6+</span></p><p class="stat-l">years of experience</p></div>
-            <div class="stat"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-users"/></svg><p class="stat-n"><span data-count="500" data-suffix="+">500+</span></p><p class="stat-l">professionals trained</p></div>
-            <div class="stat"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-layers"/></svg><p class="stat-n"><span data-count="15" data-suffix="+">15+</span></p><p class="stat-l">applications in production</p></div>
-            <div class="stat"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-bot"/></svg><p class="stat-t">Chatbots &amp; RAG in production</p></div>
+          <h1 class="hero-name" aria-label="Mamadou Alpha Baldé">
+            <span class="ln" aria-hidden="true"><span class="word"><span class="ch" style="--i:0">M</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">m</span><span class="ch" style="--i:3">a</span><span class="ch" style="--i:4">d</span><span class="ch" style="--i:5">o</span><span class="ch" style="--i:6">u</span></span> <span class="word"><span class="ch" style="--i:0">A</span><span class="ch" style="--i:1">l</span><span class="ch" style="--i:2">p</span><span class="ch" style="--i:3">h</span><span class="ch" style="--i:4">a</span></span></span>
+            <span class="ln ln2" aria-hidden="true"><span class="word serif"><span class="ch" style="--i:8">B</span><span class="ch" style="--i:9">a</span><span class="ch" style="--i:10">l</span><span class="ch" style="--i:11">d</span><span class="ch" style="--i:12">é</span></span></span>
+          </h1>
+
+          <div class="hero-bottom">
+            <div class="hero-copy">
+              <p class="role">Computer engineer, <em>founder of Korbon Labs</em></p>
+              <p class="tagline">Tech, emerging technologies &amp; AI</p>
+              <div class="hero-cta">
+                <a class="btn btn--big btn--solid magnet" href="mailto:mamadoualpha618@gmail.com"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg><span>Get in touch</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="btn btn--big" href="https://github.com/korbonya" target="_blank" rel="noopener"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg>GitHub</a>
+                <a class="btn btn--big" href="https://www.linkedin.com/in/korbonya" target="_blank" rel="noopener"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg>LinkedIn</a>
+              </div>
+            </div>
+            <figure class="portrait">
+              <div class="ph"><img src="photo.jpg" width="1024" height="1024" alt="Photo of Mamadou Alpha Baldé" fetchpriority="high" /></div>
+              <figcaption><b>Korbon Labs</b><span>Services &amp; software</span></figcaption>
+            </figure>
+          </div>
+
+          <div class="stats">
+            <div class="stat"><p class="stat-n"><span data-count="6" data-suffix="+">6+</span></p><p class="stat-l">years of experience</p></div>
+            <div class="stat"><p class="stat-n"><span data-count="500" data-suffix="+">500+</span></p><p class="stat-l">professionals trained</p></div>
+            <div class="stat"><p class="stat-n"><span data-count="15" data-suffix="+">15+</span></p><p class="stat-l">applications in production</p></div>
+            <div class="stat"><p class="stat-t">Chatbots &amp; RAG in production</p></div>
           </div>
         </div>
       </section>
 
       <div class="marquee" role="region" aria-label="Core skills">
-        <div class="marquee-track">
-          <ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li><li>MongoDB</li><li>Flutter</li><li>React Native</li><li>AI SDK (Vercel)</li><li>RAG / LLM</li><li>Tailwind</li><li>WordPress</li><li>Moodle</li></ul>
-          <div aria-hidden="true"><ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li><li>MongoDB</li><li>Flutter</li><li>React Native</li><li>AI SDK (Vercel)</li><li>RAG / LLM</li><li>Tailwind</li><li>WordPress</li><li>Moodle</li></ul></div>
-        </div>
+        <div class="marquee-track"><ul><li class="">React</li><li class="o">Next.js</li><li class="">TypeScript</li><li class="o">Node.js</li><li class="">PostgreSQL</li><li class="o">MongoDB</li><li class="">Flutter</li><li class="o">React Native</li><li class="">AI SDK (Vercel)</li><li class="o">RAG / LLM</li><li class="">Tailwind</li><li class="o">WordPress</li><li class="">Moodle</li></ul><div aria-hidden="true"><ul><li class="">React</li><li class="o">Next.js</li><li class="">TypeScript</li><li class="o">Node.js</li><li class="">PostgreSQL</li><li class="o">MongoDB</li><li class="">Flutter</li><li class="o">React Native</li><li class="">AI SDK (Vercel)</li><li class="o">RAG / LLM</li><li class="">Tailwind</li><li class="o">WordPress</li><li class="">Moodle</li></ul></div></div>
       </div>
 
       <section class="section" id="profil" aria-labelledby="h-profil">
         <div class="wrap">
-          <div class="sec-head rv"><p class="sec-idx">01 · Profile</p><h2 id="h-profil">Profile</h2></div>
+          <p class="sec-idx rv"><span class="n">01</span><span class="t">Profile</span></p>
+          <h2 id="h-profil" class="sr-only">Profile</h2>
           <div class="about">
-            <p class="about-text rv">Computer engineer and founder of <strong>Korbon Labs</strong>, a services and software company in Conakry, passionate about tech, emerging technologies and <strong>artificial intelligence</strong>. I design, ship and run software for very different uses: online learning, money transfer, point of sale, delivery, school management, construction, mapping and urban infrastructure, AI assistants. From product to production (web, mobile, servers, backups), with a steady commitment to <strong>digital skills training</strong> in Guinea.</p>
-            <aside class="card facts-card rv" style="--d:80ms">
+            <p class="about-text" data-words><span class="rw" style="--i:0">Computer</span> <span class="rw" style="--i:1">engineer</span> <span class="rw" style="--i:2">and</span> <span class="rw" style="--i:3">founder</span> <span class="rw" style="--i:4">of</span> <strong><span class="rw" style="--i:5">Korbon</span> <span class="rw" style="--i:6">Labs</span></strong><span class="rw" style="--i:7">,</span> <span class="rw" style="--i:8">a</span> <span class="rw" style="--i:9">services</span> <span class="rw" style="--i:10">and</span> <span class="rw" style="--i:11">software</span> <span class="rw" style="--i:12">company</span> <span class="rw" style="--i:13">in</span> <span class="rw" style="--i:14">Conakry,</span> <span class="rw" style="--i:15">passionate</span> <span class="rw" style="--i:16">about</span> <span class="rw" style="--i:17">tech,</span> <span class="rw" style="--i:18">emerging</span> <span class="rw" style="--i:19">technologies</span> <span class="rw" style="--i:20">and</span> <strong><span class="rw" style="--i:21">artificial</span> <span class="rw" style="--i:22">intelligence</span></strong><span class="rw" style="--i:23">.</span> <span class="rw" style="--i:24">I</span> <span class="rw" style="--i:25">design,</span> <span class="rw" style="--i:26">ship</span> <span class="rw" style="--i:27">and</span> <span class="rw" style="--i:28">run</span> <span class="rw" style="--i:29">software</span> <span class="rw" style="--i:30">for</span> <span class="rw" style="--i:31">very</span> <span class="rw" style="--i:32">different</span> <span class="rw" style="--i:33">uses:</span> <span class="rw" style="--i:34">online</span> <span class="rw" style="--i:35">learning,</span> <span class="rw" style="--i:36">money</span> <span class="rw" style="--i:37">transfer,</span> <span class="rw" style="--i:38">point</span> <span class="rw" style="--i:39">of</span> <span class="rw" style="--i:40">sale,</span> <span class="rw" style="--i:41">delivery,</span> <span class="rw" style="--i:42">school</span> <span class="rw" style="--i:43">management,</span> <span class="rw" style="--i:44">construction,</span> <span class="rw" style="--i:45">mapping</span> <span class="rw" style="--i:46">and</span> <span class="rw" style="--i:47">urban</span> <span class="rw" style="--i:48">infrastructure,</span> <span class="rw" style="--i:49">AI</span> <span class="rw" style="--i:50">assistants.</span> <span class="rw" style="--i:51">From</span> <span class="rw" style="--i:52">product</span> <span class="rw" style="--i:53">to</span> <span class="rw" style="--i:54">production</span> <span class="rw" style="--i:55">(web,</span> <span class="rw" style="--i:56">mobile,</span> <span class="rw" style="--i:57">servers,</span> <span class="rw" style="--i:58">backups),</span> <span class="rw" style="--i:59">with</span> <span class="rw" style="--i:60">a</span> <span class="rw" style="--i:61">steady</span> <span class="rw" style="--i:62">commitment</span> <span class="rw" style="--i:63">to</span> <strong><span class="rw" style="--i:64">digital</span> <span class="rw" style="--i:65">skills</span> <span class="rw" style="--i:66">training</span></strong> <span class="rw" style="--i:67">in</span> <span class="rw" style="--i:68">Guinea.</span></p>
+            <aside class="facts rv" aria-label="Additional information">
               <h3>Additional information</h3>
-              <ul>
-                <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg><div><small>Location</small>Ratoma, Conakry, Guinea</div></li>
-                <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg><div><small>Availability</small>Local missions and remote work</div></li>
-                <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-users"/></svg><div><small>Management</small>Confirmed technical leadership</div></li>
-                <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-rocket"/></svg><div><small>Mobility</small>Open to regional and international opportunities</div></li>
-                <li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-link"/></svg><div><small>References</small>Available upon request</div></li>
-              </ul>
+              <dl>
+                <div><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg><dt>Location</dt><dd>Ratoma, Conakry, Guinea</dd></div>
+                <div><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg><dt>Availability</dt><dd>Local missions and remote work</dd></div>
+                <div><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-users"/></svg><dt>Management</dt><dd>Confirmed technical leadership</dd></div>
+                <div><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-rocket"/></svg><dt>Mobility</dt><dd>Open to regional and international opportunities</dd></div>
+                <div><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-link"/></svg><dt>References</dt><dd>Available upon request</dd></div>
+              </dl>
             </aside>
           </div>
         </div>
@@ -254,47 +258,48 @@
 
       <section class="section" id="experience" aria-labelledby="h-xp">
         <div class="wrap">
-          <div class="sec-head rv"><p class="sec-idx">02 · Career</p><h2 id="h-xp">Professional experience</h2></div>
+          <p class="sec-idx rv"><span class="n">02</span><span class="t">Career</span></p>
+          <h2 id="h-xp" class="hl "><span class="w"><span style="--i:0">Professional</span></span> <em><span class="w"><span style="--i:1">experience</span></span></em></h2>
           <ol class="xp">
-        <li class="xp-item rv" style="--d:0ms">
-          <div class="xp-when"><b>Ongoing</b>Conakry, Guinea</div>
-          <article class="card xp-card">
-            <div class="xp-head"><h3>Founder &amp; Engineer</h3><span class="badge">Korbon Labs</span></div>
+        <li class="xp-item rv">
+          <div class="xp-when"><span class="xp-n">01</span><b>Ongoing</b><span>Conakry, Guinea</span></div>
+          <article class="xp-main">
+            <div class="xp-head"><h3>Founder &amp; Engineer</h3><span class="co">Korbon Labs</span></div>
             <p class="xp-sum">Services and software company: software products, custom projects, production deployment and operations.</p><ul class="dots"><li><strong>KorbonLearn:</strong> French-language online learning platform — video courses (encrypted HLS, Cloudflare R2 storage), quizzes, certificates, sales in Guinean francs — <a class="ext" href="https://learn.korbonlabs.com" target="_blank" rel="noopener">learn.korbonlabs.com</a></li><li><strong>Software and services:</strong> web and mobile applications for companies and organisations (see recent projects)</li><li><strong>Operations:</strong> self-hosted server (Docker Swarm, Dokploy, Cloudflare tunnel), continuous integration, encrypted off-site backups</li></ul>
-            <ul class="tags" aria-label="Stack"><li>Python</li><li>TypeScript</li><li>Next.js</li><li>Docker</li><li>Cloudflare</li><li>AI</li></ul>
           </article>
+          <ul class="stack" aria-label="Stack"><li>Python</li><li>TypeScript</li><li>Next.js</li><li>Docker</li><li>Cloudflare</li><li>AI</li></ul>
         </li>
-        <li class="xp-item rv" style="--d:40ms">
-          <div class="xp-when"><b>Jul. 2021 – Present</b>Conakry, Guinea</div>
-          <article class="card xp-card">
-            <div class="xp-head"><h3>Tech Lead &amp; Full-Stack Developer</h3><span class="badge">Smart SARL</span></div>
+        <li class="xp-item rv">
+          <div class="xp-when"><span class="xp-n">02</span><b>Jul. 2021 – Present</b><span>Conakry, Guinea</span></div>
+          <article class="xp-main">
+            <div class="xp-head"><h3>Tech Lead &amp; Full-Stack Developer</h3><span class="co">Smart SARL</span></div>
             <p class="xp-sum">Technical leadership and development of web and mobile applications in production. Implementation of <strong>chatbots</strong> and <strong>RAG</strong> flows with <strong>Vercel AI SDK</strong> and <strong>OpenAI API</strong>, scalable architecture (Next.js / Node.js), quality and code review.</p><ul class="dots"><li>Technical management: mentoring and leading a team of 3 developers</li><li>Architecture: design of high-performance web and mobile applications (Next.js, React Native)</li><li>Back-end: development of robust REST APIs (Express.js, PostgreSQL, MongoDB)</li><li>Collaboration: close interface with UI/UX teams (Figma, Agile)</li></ul><div class="xp-sub"><h4>Key projects</h4><ul class="dots"><li><strong>ACL Guinea BTP (2025):</strong> WordPress institutional website — <a class="ext" href="https://aclguinee.com/" target="_blank" rel="noopener">aclguinee.com</a></li><li><strong>Banking AI Chatbot (06/2024):</strong> design &amp; deployment of intelligent web application (Vercel AI SDK, OpenAI API, embeddings, RAG) — role: sole developer</li><li><strong>Visit Management System (05/2024):</strong> multi-client solution, real-time dashboard, scheduling and appointment booking — role: sole developer</li><li><strong>BSTP/FIDUXIS Platform (03–05/2024):</strong> Next.js, Express.js, PostgreSQL, scalable deployment — role: sole developer</li><li><strong>Insurance Automation (2024):</strong> underwriting &amp; claims — Next.js, Node.js, PostgreSQL</li><li><strong>SONAP (2022):</strong> station geolocation, inventory management — React, React Native</li></ul></div>
-            <ul class="tags" aria-label="Stack"><li>Next.js</li><li>Node.js</li><li>PostgreSQL</li><li>Vercel AI SDK</li><li>OpenAI API</li><li>RAG</li></ul>
           </article>
+          <ul class="stack" aria-label="Stack"><li>Next.js</li><li>Node.js</li><li>PostgreSQL</li><li>Vercel AI SDK</li><li>OpenAI API</li><li>RAG</li></ul>
         </li>
-        <li class="xp-item rv" style="--d:80ms">
-          <div class="xp-when"><b>2022 – Present</b></div>
-          <article class="card xp-card">
-            <div class="xp-head"><h3>Full-Stack &amp; Mobile Developer</h3><span class="badge badge--alt">Freelance projects</span></div>
+        <li class="xp-item rv">
+          <div class="xp-when"><span class="xp-n">03</span><b>2022 – Present</b></div>
+          <article class="xp-main">
+            <div class="xp-head"><h3>Full-Stack &amp; Mobile Developer</h3><span class="co co--alt">Freelance projects</span></div>
             <p class="xp-sum">Development of showcase websites, e-learning platforms (LMS) and mobile apps. Cloud integrations (Vercel/Netlify/DigitalOcean), performance and SEO.</p><div class="xp-sub"><h4>Key projects</h4><div class="cols-2"><div><p class="col-title">Websites &amp; CMS/LMS</p><ul class="dots"><li><strong>Campus AGIRA Africa (2025):</strong> Moodle self-hosted — <a class="ext" href="https://campus.agirafrica.com" target="_blank" rel="noopener">campus.agirafrica.com</a></li><li><strong>WFD Guinea (2024):</strong> WordPress institutional website</li><li><strong>MentorAttitude.org (2023):</strong> e-learning with integrated LMS</li><li><strong>Bacosania (2023):</strong> WordPress business website</li><li><strong>Group Bilady (2022):</strong> construction website — <a class="ext" href="https://groupbilady.com/" target="_blank" rel="noopener">groupbilady.com</a></li></ul></div><div><p class="col-title">Mobile applications</p><ul class="dots"><li><strong>Yaaden (2024):</strong> ridesharing — Flutter, Riverpod, Firebase; journey management, stations and reservations</li><li><strong>YesEnd (2024 – Present):</strong> e-commerce — Flutter, Riverpod, Firebase; product catalog, order management, push notifications</li></ul></div></div></div>
-            <ul class="tags" aria-label="Stack"><li>WordPress</li><li>Moodle</li><li>Flutter</li><li>Firebase</li><li>Vercel</li><li>Netlify</li></ul>
           </article>
+          <ul class="stack" aria-label="Stack"><li>WordPress</li><li>Moodle</li><li>Flutter</li><li>Firebase</li><li>Vercel</li><li>Netlify</li></ul>
         </li>
-        <li class="xp-item rv" style="--d:120ms">
-          <div class="xp-when"><b>Feb. – Jul. 2021</b>Conakry, Guinea</div>
-          <article class="card xp-card">
-            <div class="xp-head"><h3>Front-End &amp; Mobile Developer</h3><span class="badge">Octa SARL</span></div>
+        <li class="xp-item rv">
+          <div class="xp-when"><span class="xp-n">04</span><b>Feb. – Jul. 2021</b><span>Conakry, Guinea</span></div>
+          <article class="xp-main">
+            <div class="xp-head"><h3>Front-End &amp; Mobile Developer</h3><span class="co">Octa SARL</span></div>
             <p class="xp-sum">Development of modern interfaces and mobile apps, streaming integration and responsive UI.</p><div class="xp-sub"><h4>Key projects</h4><ul class="dots"><li>Development of Flutter applications and web development</li><li>FIM FM: radio application (Android/iOS) with streaming</li><li>Crowdfunding platform: modern and responsive UI</li></ul></div>
-            <ul class="tags" aria-label="Stack"><li>Flutter</li><li>Dart</li><li>React</li><li>Streaming</li></ul>
           </article>
+          <ul class="stack" aria-label="Stack"><li>Flutter</li><li>Dart</li><li>React</li><li>Streaming</li></ul>
         </li>
-        <li class="xp-item rv" style="--d:160ms">
-          <div class="xp-when"><b>Feb. 2020 – Dec. 2020</b>Conakry, Guinea</div>
-          <article class="card xp-card">
-            <div class="xp-head"><h3>Junior Web Developer</h3><span class="badge">Satercom Guinea</span></div>
+        <li class="xp-item rv">
+          <div class="xp-when"><span class="xp-n">05</span><b>Feb. 2020 – Dec. 2020</b><span>Conakry, Guinea</span></div>
+          <article class="xp-main">
+            <div class="xp-head"><h3>Junior Web Developer</h3><span class="co">Satercom Guinea</span></div>
             <p class="xp-sum">Front-end development and CMS integrations, first mobile applications (radio, VOD).</p><div class="xp-sub"><h4>Key projects</h4><ul class="dots"><li>Front-end development (HTML5/CSS3/JS, WordPress)</li><li>DJOMA FM: radio app (Android/iOS) — role: sole developer</li><li>KANDÉLAND TV: VOD platform</li></ul></div>
-            <ul class="tags" aria-label="Stack"><li>WordPress</li><li>Android</li><li>iOS</li><li>JavaScript</li></ul>
           </article>
+          <ul class="stack" aria-label="Stack"><li>WordPress</li><li>Android</li><li>iOS</li><li>JavaScript</li></ul>
         </li>
           </ol>
         </div>
@@ -302,58 +307,63 @@
 
       <section class="section" id="projets" aria-labelledby="h-proj">
         <div class="wrap">
-          <div class="sec-head rv"><p class="sec-idx">03 · Work</p><h2 id="h-proj">Recent projects</h2><p>A selection from my repositories at <a class="ext" href="https://github.com/korbonya" target="_blank" rel="noopener">github.com/korbonya</a>, showing the range of topics.</p></div>
-          <div class="bento">
-            <article class="card cat cat--wide rv" style="--d:0ms"><span class="cat-ico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-graduation-cap"/></svg></span><h3>Education</h3><ul class="dots"><li>KorbonLearn platform</li><li>school administration and finance management</li><li>offline Arabic learning app (Flutter, spaced repetition)</li><li>hands-on track to build and evaluate AI applications</li><li>training materials for the RCUN programme in Nzérékoré</li></ul></article>
-            <article class="card cat cat--wide rv" style="--d:70ms"><span class="cat-ico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-wallet"/></svg></span><h3>Finance &amp; retail</h3><ul class="dots"><li>Canada–Guinea exchange-rate and money-transfer app (<a class="ext" href="https://guicanfly.com" target="_blank" rel="noopener">guicanfly.com</a>)</li><li>electronic credit distribution platform</li><li>point-of-sale apps (web and mobile)</li><li>sales, stock and credit tracking for small shops</li></ul></article>
-            <article class="card cat  rv" style="--d:140ms"><span class="cat-ico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-truck"/></svg></span><h3>Logistics &amp; services</h3><ul class="dots"><li>restaurant meal delivery marketplace</li><li>bus station desktop app</li><li>video wedding and naming-ceremony invitations with RSVP page</li></ul></article>
-            <article class="card cat  rv" style="--d:0ms"><span class="cat-ico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-hard-hat"/></svg></span><h3>Construction &amp; industry</h3><ul class="dots"><li>ERP (ERPNext) for a construction group</li><li>construction quote assistant for Guinea</li><li>brickworks management (purchasing, stock, quality, sites)</li></ul></article>
-            <article class="card cat  rv" style="--d:70ms"><span class="cat-ico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-map"/></svg></span><h3>Mapping &amp; city</h3><ul class="dots"><li>Atlas 224 mapping application</li><li>traffic light supervision and maintenance</li><li>interactive NTCIP guide with intersection simulator</li></ul></article>
-            <article class="card cat cat--full cat--ia rv" style="--d:140ms"><span class="cat-ico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-bot"/></svg></span><h3>AI &amp; media</h3><ul class="dots"><li>chatbots and assistants (Vercel AI SDK, OpenAI, RAG)</li><li>local, reproducible video generation workshop</li></ul></article>
-          </div>
+          <p class="sec-idx rv"><span class="n">03</span><span class="t">Work</span></p>
+          <h2 id="h-proj" class="hl "><span class="w"><span style="--i:0">Recent</span></span> <em><span class="w"><span style="--i:1">projects</span></span></em></h2>
+          <p class="sec-lead rv">A selection from my repositories at <a class="ext" href="https://github.com/korbonya" target="_blank" rel="noopener">github.com/korbonya</a>, showing the range of topics.</p>
+          <ul class="index">
+            <li class="idx-row rv"><span class="idx-n">01</span><h3>Education</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-graduation-cap"/></svg><ul class="idx-items"><li>KorbonLearn platform</li><li>school administration and finance management</li><li>offline Arabic learning app (Flutter, spaced repetition)</li><li>hands-on track to build and evaluate AI applications</li><li>training materials for the RCUN programme in Nzérékoré</li></ul></li>
+            <li class="idx-row rv"><span class="idx-n">02</span><h3>Finance &amp; retail</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-wallet"/></svg><ul class="idx-items"><li>Canada–Guinea exchange-rate and money-transfer app (<a class="ext" href="https://guicanfly.com" target="_blank" rel="noopener">guicanfly.com</a>)</li><li>electronic credit distribution platform</li><li>point-of-sale apps (web and mobile)</li><li>sales, stock and credit tracking for small shops</li></ul></li>
+            <li class="idx-row rv"><span class="idx-n">03</span><h3>Logistics &amp; services</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-truck"/></svg><ul class="idx-items"><li>restaurant meal delivery marketplace</li><li>bus station desktop app</li><li>video wedding and naming-ceremony invitations with RSVP page</li></ul></li>
+            <li class="idx-row rv"><span class="idx-n">04</span><h3>Construction &amp; industry</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-hard-hat"/></svg><ul class="idx-items"><li>ERP (ERPNext) for a construction group</li><li>construction quote assistant for Guinea</li><li>brickworks management (purchasing, stock, quality, sites)</li></ul></li>
+            <li class="idx-row rv"><span class="idx-n">05</span><h3>Mapping &amp; city</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-map"/></svg><ul class="idx-items"><li>Atlas 224 mapping application</li><li>traffic light supervision and maintenance</li><li>interactive NTCIP guide with intersection simulator</li></ul></li>
+            <li class="idx-row rv"><span class="idx-n">06</span><h3>AI &amp; media</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-bot"/></svg><ul class="idx-items"><li>chatbots and assistants (Vercel AI SDK, OpenAI, RAG)</li><li>local, reproducible video generation workshop</li></ul></li>
+          </ul>
         </div>
       </section>
 
       <section class="section" id="formation" aria-labelledby="h-train">
         <div class="wrap">
-          <div class="sec-head rv"><p class="sec-idx">04 · Teaching</p><h2 id="h-train">Training &amp; teaching</h2></div>
-          <div class="train">
-            <article class="card t-card rv" style="--d:0ms"><div class="t-top"><h3 class="t-org">Enabel</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-presentation"/></svg></div><p class="t-when">Nov. – Dec. 2026</p><p class="t-desc">Digital marketing course (42 h in person and 12 h of online coaching), delivered with a local consulting firm</p></article>
-            <article class="card t-card rv" style="--d:70ms"><div class="t-top"><h3 class="t-org">WFD Guinea</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-presentation"/></svg></div><p class="t-when">Nov. 2024 – Present</p><p class="t-desc">“Digital opportunities” module of a training programme for young people aged 18–35 — <b>12+ cohorts</b>, <b>360+ participants</b></p></article>
-            <article class="card t-card rv" style="--d:140ms"><div class="t-top"><h3 class="t-org">ANSUTEN</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-presentation"/></svg></div><p class="t-when">Dec. 2025 · Nzérékoré</p><p class="t-desc"><b>RCUN programme, 3rd edition</b>: digital skills capacity building — digital culture, office software and practical work; online course materials built for the session</p></article>
-            <article class="card t-card rv" style="--d:0ms"><div class="t-top"><h3 class="t-org">ODC</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-presentation"/></svg></div><p class="t-when">Sep. – Oct. 2025</p><p class="t-desc">Flutter mobile development bootcamp</p></article>
-            <article class="card t-card rv" style="--d:70ms"><div class="t-top"><h3 class="t-org">Nimba Hub</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-presentation"/></svg></div><p class="t-when">Jun. – Sep. 2024</p><p class="t-desc"><b>1000 Tech Leaders (1st edition)</b>: front-end development trainer — 3 cohorts of 30 participants</p></article>
-            <article class="card t-card rv" style="--d:140ms"><div class="t-top"><h3 class="t-org">ODC</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-presentation"/></svg></div><p class="t-when">May – Dec. 2023</p><p class="t-desc">MERN Stack (15 days) — 2 cohorts of 15 developers</p></article>
-            <article class="card t-card rv" style="--d:0ms"><div class="t-top"><h3 class="t-org">ODC</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-presentation"/></svg></div><p class="t-when">Jun. 2023</p><p class="t-desc">Accelerated MERN Stack (10 days) — 30 participants</p></article>
-            <article class="card t-card rv" style="--d:70ms"><div class="t-top"><h3 class="t-org">ODC</h3><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-presentation"/></svg></div><p class="t-desc">Design sessions: Canva &amp; Figma — 3 cohorts</p></article>
-          </div>
+          <p class="sec-idx rv"><span class="n">04</span><span class="t">Teaching</span></p>
+          <h2 id="h-train" class="hl "><span class="w"><span style="--i:0">Training</span></span> <span class="w"><span style="--i:1">&amp;</span></span> <em><span class="w"><span style="--i:2">teaching</span></span></em></h2>
+          <ul class="index train">
+            <li class="idx-row rv"><span class="idx-n">01</span><h3>Enabel</h3><span class="when">Nov. – Dec. 2026</span><p class="desc">Digital marketing course (42 h in person and 12 h of online coaching), delivered with a local consulting firm</p></li>
+            <li class="idx-row rv"><span class="idx-n">02</span><h3>WFD Guinea</h3><span class="when">Nov. 2024 – Present</span><p class="desc">“Digital opportunities” module of a training programme for young people aged 18–35 — <b>12+ cohorts</b>, <b>360+ participants</b></p></li>
+            <li class="idx-row rv"><span class="idx-n">03</span><h3>ANSUTEN</h3><span class="when">Dec. 2025 · Nzérékoré</span><p class="desc"><b>RCUN programme, 3rd edition</b>: digital skills capacity building — digital culture, office software and practical work; online course materials built for the session</p></li>
+            <li class="idx-row rv"><span class="idx-n">04</span><h3>ODC</h3><span class="when">Sep. – Oct. 2025</span><p class="desc">Flutter mobile development bootcamp</p></li>
+            <li class="idx-row rv"><span class="idx-n">05</span><h3>Nimba Hub</h3><span class="when">Jun. – Sep. 2024</span><p class="desc"><b>1000 Tech Leaders (1st edition)</b>: front-end development trainer — 3 cohorts of 30 participants</p></li>
+            <li class="idx-row rv"><span class="idx-n">06</span><h3>ODC</h3><span class="when">May – Dec. 2023</span><p class="desc">MERN Stack (15 days) — 2 cohorts of 15 developers</p></li>
+            <li class="idx-row rv"><span class="idx-n">07</span><h3>ODC</h3><span class="when">Jun. 2023</span><p class="desc">Accelerated MERN Stack (10 days) — 30 participants</p></li>
+            <li class="idx-row rv"><span class="idx-n">08</span><h3>ODC</h3><span class="when"></span><p class="desc">Design sessions: Canva &amp; Figma — 3 cohorts</p></li>
+          </ul>
         </div>
       </section>
 
       <section class="section" id="competences" aria-labelledby="h-skills">
         <div class="wrap">
-          <div class="sec-head rv"><p class="sec-idx">05 · Toolbox</p><h2 id="h-skills">Technical skills</h2></div>
+          <p class="sec-idx rv"><span class="n">05</span><span class="t">Toolbox</span></p>
+          <h2 id="h-skills" class="hl "><span class="w"><span style="--i:0">Technical</span></span> <em><span class="w"><span style="--i:1">skills</span></span></em></h2>
           <div class="skills">
-            <article class="card sk rv" style="--d:0ms"><div class="sk-head"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-code-xml"/></svg><h3>Front-end</h3></div><ul><li><b>Expert</b>React, Next.js, TypeScript, JavaScript (ES6+)</li><li><b>Mobile</b>React Native, Expo, Flutter (Riverpod)</li><li><b>UI/UX</b>Tailwind/shadcn, Figma, Canva</li></ul></article>
-            <article class="card sk rv" style="--d:60ms"><div class="sk-head"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-server"/></svg><h3>Back-end &amp; Cloud</h3></div><ul><li><b>Runtime</b>Node.js</li><li><b>Databases</b>PostgreSQL, MongoDB, Firebase</li><li><b>API</b>REST, JWT, third-party integrations</li><li><b>Cloud &amp; Deployment</b>Firebase, DigitalOcean, Vercel, Netlify</li></ul></article>
-            <article class="card sk rv" style="--d:120ms"><div class="sk-head"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-layers"/></svg><h3>CMS &amp; LMS</h3></div><ul><li><b>WordPress</b>Institutional, e-commerce</li><li><b>Moodle</b>Self-hosted</li><li><b>LMS</b>Platform design</li></ul></article>
-            <article class="card sk rv" style="--d:180ms"><div class="sk-head"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-brain-circuit"/></svg><h3>AI &amp; SDK</h3></div><ul><li><b>SDK</b>Vercel AI SDK (streaming, tools), OpenAI API</li><li><b>RAG</b>Chunking, embeddings, vector store, retrieval</li><li><b>Prod</b>AI web apps (chatbots, assistants, observability)</li></ul></article>
+            <article class="sk rv"><div class="sk-head"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-code-xml"/></svg><h3>Front-end</h3></div><ul><li><b>Expert</b>React, Next.js, TypeScript, JavaScript (ES6+)</li><li><b>Mobile</b>React Native, Expo, Flutter (Riverpod)</li><li><b>UI/UX</b>Tailwind/shadcn, Figma, Canva</li></ul></article>
+            <article class="sk rv"><div class="sk-head"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-server"/></svg><h3>Back-end &amp; Cloud</h3></div><ul><li><b>Runtime</b>Node.js</li><li><b>Databases</b>PostgreSQL, MongoDB, Firebase</li><li><b>API</b>REST, JWT, third-party integrations</li><li><b>Cloud &amp; Deployment</b>Firebase, DigitalOcean, Vercel, Netlify</li></ul></article>
+            <article class="sk rv"><div class="sk-head"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-layers"/></svg><h3>CMS &amp; LMS</h3></div><ul><li><b>WordPress</b>Institutional, e-commerce</li><li><b>Moodle</b>Self-hosted</li><li><b>LMS</b>Platform design</li></ul></article>
+            <article class="sk rv"><div class="sk-head"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-brain-circuit"/></svg><h3>AI &amp; SDK</h3></div><ul><li><b>SDK</b>Vercel AI SDK (streaming, tools), OpenAI API</li><li><b>RAG</b>Chunking, embeddings, vector store, retrieval</li><li><b>Prod</b>AI web apps (chatbots, assistants, observability)</li></ul></article>
           </div>
 
-          <div class="sec-head rv" style="margin-top:clamp(56px,8vw,104px)"><p class="sec-idx">06 · Highlights</p><h2>Achievements &amp; leadership</h2></div>
-          <ul class="wins">
-            <li class="win rv" style="--d:0ms"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg><span>500+ professionals trained</span></li>
-            <li class="win rv" style="--d:60ms"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg><span>15+ applications in production (web, mobile, CMS)</span></li>
-            <li class="win rv" style="--d:120ms"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg><span>Mentoring and guidance of 5 developers</span></li>
-            <li class="win win--hl rv" style="--d:0ms"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-award"/></svg><span>First banking AI chatbot integrated in a web application in Guinea</span></li>
-            <li class="win rv" style="--d:60ms"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg><span>6+ CMS/LMS platforms deployed</span></li>
-            <li class="win rv" style="--d:120ms"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg><span>4+ Flutter mobile applications in production</span></li>
-          </ul>
+          <p class="sec-idx rv gap"><span class="n">06</span><span class="t">Highlights</span></p>
+          <h2 id="h-wins" class="hl "><span class="w"><span style="--i:0">Achievements</span></span> <span class="w"><span style="--i:1">&amp;</span></span> <em><span class="w"><span style="--i:2">leadership</span></span></em></h2>
+          <ol class="wins">
+            <li class="win rv"><span class="idx-n">01</span><span class="win-t">500+ professionals trained</span></li>
+            <li class="win rv"><span class="idx-n">02</span><span class="win-t">15+ applications in production (web, mobile, CMS)</span></li>
+            <li class="win rv"><span class="idx-n">03</span><span class="win-t">Mentoring and guidance of 5 developers</span></li>
+            <li class="win win--hl rv"><span class="idx-n">04</span><span class="win-t">First banking AI chatbot integrated in a web application in Guinea</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-award"/></svg></li>
+            <li class="win rv"><span class="idx-n">05</span><span class="win-t">6+ CMS/LMS platforms deployed</span></li>
+            <li class="win rv"><span class="idx-n">06</span><span class="win-t">4+ Flutter mobile applications in production</span></li>
+          </ol>
 
           <div class="trio">
-            <section class="card mini rv" aria-labelledby="h-edu"><h3 id="h-edu"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-graduation-cap"/></svg>Education</h3><p><strong>Professional Bachelor’s – Computer Engineering (Bachelor+4)</strong><span class="sub-l">University International College, Conakry</span><span class="sub-l mono-l">Oct. 2015 – Jul. 2019</span></p></section>
-            <section class="card mini rv" style="--d:70ms" aria-labelledby="h-cert"><h3 id="h-cert"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-award"/></svg>Certifications</h3><ul><li>React Certificate — HackerRank (Jul. 2022)</li><li>HTML5 – Animations &amp; Games — FUN (Apr. 2018)</li></ul></section>
-            <section class="card mini rv" style="--d:140ms" aria-labelledby="h-lang"><h3 id="h-lang"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-languages"/></svg>Languages</h3><ul><li>French: native</li><li>English: professional</li></ul></section>
+            <section class="mini rv" aria-labelledby="h-edu"><h3 id="h-edu"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-graduation-cap"/></svg>Education</h3><p><strong>Professional Bachelor’s – Computer Engineering (Bachelor+4)</strong><span class="sub-l">University International College, Conakry</span><span class="sub-l">Oct. 2015 – Jul. 2019</span></p></section>
+            <section class="mini rv" aria-labelledby="h-cert"><h3 id="h-cert"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-award"/></svg>Certifications</h3><ul><li>React Certificate — HackerRank (Jul. 2022)</li><li>HTML5 – Animations &amp; Games — FUN (Apr. 2018)</li></ul></section>
+            <section class="mini rv" aria-labelledby="h-lang"><h3 id="h-lang"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-languages"/></svg>Languages</h3><ul><li>French: native</li><li>English: professional</li></ul></section>
           </div>
         </div>
       </section>
@@ -361,22 +371,21 @@
 
     <footer class="contact" id="contact" aria-labelledby="h-contact">
       <div class="wrap">
-        <p class="sec-idx rv">07 · Contact</p>
-        <h2 id="h-contact" class="rv" style="margin-top:18px">Let’s talk about your project.</h2>
-        <a class="contact-mail rv" href="mailto:mamadoualpha618@gmail.com">mamadoualpha618@gmail.com<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg></a>
+        <p class="sec-idx rv"><span class="n">07</span><span class="t">Contact</span></p>
+        <h2 id="h-contact" class="hl big"><span class="w"><span style="--i:0">Let’s</span></span> <span class="w"><span style="--i:1">talk</span></span> <span class="w"><span style="--i:2">about</span></span> <span class="w"><span style="--i:3">your</span></span> <em><span class="w"><span style="--i:4">project.</span></span></em></h2>
+        <a class="contact-mail rv" href="mailto:mamadoualpha618@gmail.com"><span>mamadoualpha618@gmail.com</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg></a>
         <ul class="contact-list">
           <li class="rv"><a href="tel:+224622809716"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span><small>Phone</small>+224 622 80 97 16</span></a></li>
-          <li class="rv" style="--d:60ms"><span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg><span><small>Location</small>Ratoma, Conakry, Guinea</span></span></li>
-          <li class="rv" style="--d:120ms"><a href="https://github.com/korbonya" target="_blank" rel="noopener"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg><span><small>GitHub</small>github.com/korbonya</span></a></li>
-          <li class="rv" style="--d:180ms"><a href="https://www.linkedin.com/in/korbonya" target="_blank" rel="noopener"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg><span><small>LinkedIn</small>linkedin.com/in/korbonya</span></a></li>
-          <li class="rv" style="--d:240ms"><a href="https://learn.korbonlabs.com" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg><span><small>Korbon Labs</small>learn.korbonlabs.com</span></a></li>
+          <li class="rv"><span class="static"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg><span><small>Location</small>Ratoma, Conakry, Guinea</span></span></li>
+          <li class="rv"><a href="https://github.com/korbonya" target="_blank" rel="noopener"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg><span><small>GitHub</small>github.com/korbonya</span></a></li>
+          <li class="rv"><a href="https://www.linkedin.com/in/korbonya" target="_blank" rel="noopener"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg><span><small>LinkedIn</small>linkedin.com/in/korbonya</span></a></li>
+          <li class="rv"><a href="https://learn.korbonlabs.com" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg><span><small>Korbon Labs</small>learn.korbonlabs.com</span></a></li>
         </ul>
         <div class="foot"><span>Conakry, Guinea</span><span>Icons: Lucide (ISC), Bootstrap Icons (MIT), Simple Icons (CC0) · Fonts: Bricolage Grotesque, Instrument Sans, JetBrains Mono (SIL OFL)</span></div>
       </div>
     </footer>
 
-    <div id="toast" class="toast no-print" role="status" aria-live="polite"></div>
-
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
     <script defer src="script.js"></script>
   </body>
 </html>
