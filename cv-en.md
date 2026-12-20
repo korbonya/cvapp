@@ -129,14 +129,22 @@ A selection from [github.com/korbonya](https://github.com/korbonya):
 
 ### **Expert Trainer** — *Guinean Tech Ecosystem*
 
-**Enabel** — digital marketing training, in partnership with local consulting firms
+**Enabel** *(Nov. – Dec. 2026)*
+- Digital marketing course: 42 h in person and 12 h of online coaching, delivered with a local consulting firm
 
 **WFD Guinea** *(Nov. 2024 – Present)*
-- "Digital Opportunities" module: **12+ cohorts, 360+ participants**
+- “Digital opportunities” module of a training programme for young people aged 18–35: **12+ cohorts, 360+ participants**
+
+**ANSUTEN – RCUN programme, 3rd edition** *(Dec. 2025, Nzérékoré)*
+- Digital skills capacity building: digital culture, Word, Excel, PowerPoint, Outlook and practical work
+- Online course materials built for the session
 
 **Nimba Hub – 1000 Tech Leaders (1st edition)** *(June – Sep. 2024)*
 - Advanced frontend training and digital skills
 - Facilitation of **3 cohorts of 30 participants**
+
+**ODC (Orange Digital Center)** *(Sep. – Oct. 2025)*
+- Flutter mobile development bootcamp
 
 **ODC (Orange Digital Center)** *(May – Dec. 2023)*
 - Intensive MERN Stack training (15 days)

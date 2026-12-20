@@ -129,14 +129,22 @@ Sélection tirée de [github.com/korbonya](https://github.com/korbonya) :
 
 ### **Formateur Expert** — *Écosystème Tech Guinéen*
 
-**Enabel** — formations au marketing digital, en collaboration avec des cabinets de la place
+**Enabel** *(Nov. – Déc. 2026)*
+- Parcours de marketing digital : 42 h en présentiel et 12 h de coaching en ligne, mené avec un cabinet de la place
 
 **WFD Guinée** *(Nov. 2024 – Présent)*
-- Module "Opportunités du Numérique" : **12+ cohortes, 360+ participants**
+- Module « Opportunités du numérique » du programme de formation de jeunes de 18 à 35 ans : **12+ cohortes, 360+ participants**
+
+**ANSUTEN – programme RCUN, 3e édition** *(Déc. 2025, Nzérékoré)*
+- Renforcement des capacités à l’usage du numérique : culture numérique, Word, Excel, PowerPoint, Outlook et travaux pratiques
+- Supports de cours en ligne conçus pour la session
 
 **Nimba Hub – 1000 Tech Leaders (1re édition)** *(Juin – Sept. 2024)*
 - Formation frontend avancée et compétences numériques
 - Animation de **3 cohortes de 30 participants**
+
+**ODC (Orange Digital Center)** *(Sept. – Oct. 2025)*
+- Bootcamp de développement mobile Flutter
 
 **ODC (Orange Digital Center)** *(Mai – Déc. 2023)*
 - Formation intensive MERN Stack (15 jours)
